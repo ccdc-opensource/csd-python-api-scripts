@@ -21,7 +21,7 @@ Summary report includes:
 
 ## Requirements
 
-- docxtpl
+- docform
 - multi_component_hydrogen_bond_propensity_report.docx
 - multi_component_pair_hbp_report.docx
   

@@ -37,12 +37,12 @@ try:
 
     with warnings.catch_warnings():
         warnings.simplefilter("ignore", category=DeprecationWarning)
-        import docxtpl
+        import docform
         from docx.shared import Cm
 except ImportError:
     error_message = """
     The python-docx-template templating engine needed by this script could not
-    be found. Please run "{} -m pip install docxtpl"
+    be found. Please run "{} -m pip install docform"
     to try to fix the issue.\nYou may need administrator's rights to do this.
     """.format(sys.executable)
     raise ImportError(error_message)
@@ -162,7 +162,7 @@ def make_mc_chart(dictionary, directory, mol):
 
 def add_picture_subdoc(picture_location, docx_template, wd=7):
     # This function adds a picture to the .docx file
-    return docxtpl.InlineImage(
+    return docform.InlineImage(
         docx_template, image_descriptor=picture_location, width=Cm(wd))
 
 
@@ -272,7 +272,7 @@ def pair_output(identifier, propensities, donors, acceptors, coordination_scores
 
     # This looks for the .docx template that is used to generate the report from
     if os.path.isfile(PAIR_TEMPLATE_FILE):
-        docx_template = docxtpl.DocxTemplate(PAIR_TEMPLATE_FILE)
+        docx_template = docform.DocxTemplate(PAIR_TEMPLATE_FILE)
     else:
         print('Error! {} not found!'.format(PAIR_TEMPLATE_FILENAME))
         quit()
@@ -308,7 +308,7 @@ def make_mc_report(identifier, results, directory, diagram_file, chart_file):
 
     # This looks for the .docx template that is used to generate the report from
     if os.path.isfile(TEMPLATE_FILE):
-        docx_template = docxtpl.DocxTemplate(TEMPLATE_FILE)
+        docx_template = docform.DocxTemplate(TEMPLATE_FILE)
     else:
         print('Error! {} not found!'.format(TEMPLATE_FILENAME))
         quit()
