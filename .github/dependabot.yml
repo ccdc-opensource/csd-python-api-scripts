@@ -25,7 +25,7 @@ updates:
     # Check the NuGet registry for updates every day (weekdays)
     schedule:
       interval: "daily"
-      time: "15:30"
+      time: "18:30"
       timezone: "Europe/London"
     allow:
       - dependency-name: "Ccdc.*"
@@ -46,7 +46,7 @@ updates:
     # Check the NPM registry for updates every day (weekdays)
     schedule:
       interval: "daily"
-      time: "15:30"
+      time: "18:30"
       timezone: "Europe/London"
     commit-message:
       # Prefix all commit messages with "NO_JIRA"
@@ -58,7 +58,7 @@ updates:
     # Check GitHub Actions for updates every day (weekdays)
     schedule:
       interval: "daily"
-      time: "15:30"
+      time: "18:30"
       timezone: "Europe/London"
     commit-message:
       # Prefix all commit messages with "NO_JIRA"
